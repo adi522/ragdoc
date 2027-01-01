@@ -1,0 +1,39 @@
+  rate limited, waiting 60s before retrying Can the battery be replaced in the field...
+
+PER QUESTION
+q01  best=0.755  recall@5=true   citations 1/1 verified  shown=answered 
+q02  best=0.681  recall@5=true   citations 1/1 verified  shown=answered 
+q03  best=0.710  recall@5=true   citations 1/1 verified  shown=answered 
+q04  best=0.692  recall@5=true   citations 1/1 verified  shown=answered 
+q05  best=0.784  recall@5=true   citations 1/1 verified  shown=answered 
+q06  best=0.700  recall@5=true   citations 1/1 verified  shown=answered 
+q07  best=0.729  recall@5=true   citations 2/2 verified  shown=answered 
+q08  best=0.724  recall@5=true   citations 1/1 verified  shown=answered 
+q09  best=0.690  recall@5=true   citations 1/1 verified  shown=answered 
+q10  best=0.713  recall@5=true   citations 1/1 verified  shown=answered 
+q11  best=0.666  recall@5=true   citations 1/1 verified  shown=answered 
+q12  best=0.713  recall@5=true   citations 1/1 verified  shown=answered 
+q13  best=0.744  recall@5=true   citations 1/1 verified  shown=answered 
+q14  best=0.589  recall@5=true   citations 1/1 verified  shown=answered 
+q15  best=0.747  recall@5=true   citations 1/1 verified  shown=answered 
+q16  best=0.611  recall@5=  -  citations 0/0 verified  shown=refused  
+q17  best=0.628  recall@5=  -  citations 0/0 verified  shown=refused  
+q18  best=0.639  recall@5=  -  citations 0/0 verified  shown=refused  
+q19  best=0.670  recall@5=  -  citations 0/0 verified  shown=refused  
+q20  best=0.639  recall@5=  -  citations 0/0 verified  shown=refused  
+
+retrieval recall@5 (answerable questions): 100% (15/15)
+citations: 16/16 of the quotes the model offered survived verification
+
+THRESHOLD SWEEP (gate = best score; answered also needs a verified citation)
+minScore  answered  falseRefusals  falseAnswers(gate leak)
+0.15      15        0              5
+0.20      15        0              5
+0.22      15        0              5
+0.25      15        0              5
+0.30      15        0              5
+0.35      15        0              5
+0.40      15        0              5
+0.45      15        0              5
+
+api errors (excluded from the numbers above): 0
