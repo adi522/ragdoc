@@ -1,0 +1,22 @@
+[
+  { "id": "q01", "question": "What kind of battery does the Nimbus Field Sensor X2 use?", "expectDoc": "sample-nimbus", "expectPage": 2, "anchor": "lithium thionyl chloride" },
+  { "id": "q02", "question": "Can the battery be replaced in the field?", "expectDoc": "sample-nimbus", "expectPage": 2, "anchor": "not replaceable in the field" },
+  { "id": "q03", "question": "At what submersion depth does the warranty stop applying?", "expectDoc": "sample-nimbus", "expectPage": 2, "anchor": "Submersion beyond 30 m" },
+  { "id": "q04", "question": "How often does Nimbus recommend factory recalibration?", "expectDoc": "sample-nimbus", "expectPage": 3, "anchor": "every 36 months" },
+  { "id": "q05", "question": "How long are raw readings kept in the Nimbus Cloud?", "expectDoc": "sample-nimbus", "expectPage": 4, "anchor": "Raw readings are retained" },
+  { "id": "q06", "question": "What is the current firmware version of the X2?", "expectDoc": "sample-nimbus", "expectPage": 4, "anchor": "2.4.1" },
+  { "id": "q07", "question": "Which wireless technologies does the X2 not support?", "expectDoc": "sample-nimbus", "expectPage": 5, "anchor": "LoRaWAN" },
+  { "id": "q08", "question": "What is the relative humidity accuracy of the sensor?", "expectDoc": "sample-nimbus", "expectPage": 3, "anchor": "Relative humidity" },
+  { "id": "q09", "question": "What is the nightly hotel cap for a domestic metro?", "expectDoc": "sample-vantage-policy", "expectPage": 2, "anchor": "9,000" },
+  { "id": "q10", "question": "How much can an employee claim for home office equipment?", "expectDoc": "sample-vantage-policy", "expectPage": 3, "anchor": "25,000" },
+  { "id": "q11", "question": "What is the monthly internet stipend?", "expectDoc": "sample-vantage-policy", "expectPage": 3, "anchor": "1,500" },
+  { "id": "q12", "question": "What happens to a claim that contains altered receipts?", "expectDoc": "sample-vantage-policy", "expectPage": 4, "anchor": "altered receipts" },
+  { "id": "q13", "question": "Is Pune treated as a metro for the daily allowance?", "expectDoc": "sample-vantage-faq", "expectPage": 1, "anchor": "Pune is on the metro list" },
+  { "id": "q14", "question": "Can I fly business class to Singapore?", "expectDoc": "sample-vantage-faq", "expectPage": 2, "anchor": "business class" },
+  { "id": "q15", "question": "When is an approved expense claim actually paid?", "expectDoc": "sample-vantage-faq", "expectPage": 3, "anchor": "next monthly payroll" },
+  { "id": "q16", "question": "How many employees does Vantage Labs have?", "expectDoc": null, "expectPage": null, "anchor": null },
+  { "id": "q17", "question": "What is the notice period for resignation?", "expectDoc": null, "expectPage": null, "anchor": null },
+  { "id": "q18", "question": "Can I claim a gym membership on expenses?", "expectDoc": null, "expectPage": null, "anchor": null },
+  { "id": "q19", "question": "What is the Bluetooth range of the sensor?", "expectDoc": null, "expectPage": null, "anchor": null },
+  { "id": "q20", "question": "Does the policy cover relocation expenses?", "expectDoc": null, "expectPage": null, "anchor": null }
+]
